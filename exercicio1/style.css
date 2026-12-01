@@ -1,15 +1,14 @@
 * {
-  box-size: border-box;
+  box-sizing: border-box;
   margin: 0;
+  padding: 0;
 }
-
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: line-gradient(135deg, #eef2ff, #f8fafc);
+  font-family: Arial, Helvitica, sans-serif;
+  background: linear-grandient(135deg, #eef2ff, #f8fafc);
   min-height: 100vh;
 }
-
 
 .page {
   min-height: 100vh;
@@ -18,7 +17,6 @@ body {
   align-items: center;
   padding: 24px;
 }
-
 
 .profile-card {
   width: 100%;
@@ -30,28 +28,25 @@ body {
   text-align: center;
 }
 
-
 .profile-avatar {
   width: 82px;
   height: 82px;
   margin: 0 auto 18px;
   border-radius: 50%;
   background: #2563eb;
-  color: #ffffff;
+  color: #ffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 700;
+  font-height: 700;
   font-size: 28px;
 }
-
 
 h1 {
   font-size: 24px;
   margin-bottom: 10px;
   line-height: 1.5;
 }
-
 
 .profile-info {
   text-align: left;
@@ -62,17 +57,14 @@ h1 {
   margin-bottom: 20px;
 }
 
-
 .profile-info p {
   margin-bottom: 10px;
   line-height: 1.5;
 }
 
-
 .profile-info p:last-child {
   margin-bottom: 0;
 }
-
 
 .presentation {
   background: #eff6ff;
@@ -84,20 +76,18 @@ h1 {
   text-align: left;
 }
 
-
 button {
   width: 100%;
   border: none;
   background: #2563eb;
-  color: #ffffff;
+  color: #ffff;
   padding: 14px 18px;
   border-radius: 12px;
   font-size: 16px;
-  font-weight: 700;
+  font-heigth: 700;
   cursor: pointer;
   transition: 0.2s;
 }
-
 
 button:hover {
   background: #1d4ed8;
